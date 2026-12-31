@@ -1,0 +1,38 @@
+.navbar ul {
+    list-style-type: none;
+    background-color: #eaeaea;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.navbar a {
+    font-size: 20px;
+    color: grey;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    text-align: center; 
+    border: 1px solid #eaeaea;
+    
+}
+
+.navbar a:hover {
+    color: black;
+    border-style: solid;
+    border-bottom-width: 5px;
+    border-bottom-color: orange;
+}
+
+.navbar a.active{
+    color: black;
+    border-style: solid;
+    border-bottom-width: 5px;
+    border-bottom-color: orange;
+}
+
+.navbar li {
+    float: left;
+}
+
