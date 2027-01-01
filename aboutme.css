@@ -1,0 +1,34 @@
+.aboutme {
+    overflow: hidden;
+    
+}
+
+.aboutmeimg {
+    float: right;
+    width: 200px;
+    margin: 0 0 10px 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+@media (max-width: 600px) {
+  .aboutmeimg {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+    width: 60%;
+  }
+
+  .aboutmetxt,
+  .aboutme p {
+    margin-top: 0;
+  }
+
+  .aboutme {
+    padding: 15px;
+  }
+
+  .title-heading {
+    font-size: 1.5rem;
+  }
+}

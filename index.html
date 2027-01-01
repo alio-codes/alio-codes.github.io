@@ -4,22 +4,23 @@
   <style>
     
 
-    body {
+    body{
       font-family: sans-serif;
     }
 
     main {
       padding-top: 10px;
     }
-    .profilepic{
-      margin: 0 auto;
-      display: block;
-    }
+    
     footer{
       padding-top: 50px;
     }
   </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="aboutme.css">
+  <link rel="stylesheet" href="current.css">
+  <link rel="stylesheet" href="footer.css">
 </head>
 
 
@@ -30,42 +31,48 @@
     <ul>
       <li><a href="index.html" class="active">About Me</a></li>
       <li><a href="projects.html">Projects</a></li>
+
     </ul>
   </nav>
 
   <main>
+    <section class="aboutme">
+    <img src="profilepicture.jpg" alt="A picture of me." width=150px class="aboutmeimg">
     
-    <img src="profilepicture.jpg" alt="A picture of me." width=150px class="profilepic">
-    
-    <p>Greetings! I'm an Informatics (Data Science track) student at UMass Amherst with a strong interest in using
+    <p >Greetings! I'm an Informatics (Data Science track) student at UMass Amherst with a strong interest in using
       machine learning and statistical modeling to improve health outcomes. I've built decision tree, random forest, and
       XGBoost models in R to identify drivers of workplace absenteeism and hospital-acquired infection risk, and I'm
       eager to apply these skills to real-world biomedical and health data as a data science intern.</p>
+      <!-- <br> -->
+      <p>Check out my recent projects in the "Projects" section. </p>
+    </section>
 
+    <section>
+      <h1>What I'm Up To Right Now </h1>
+      <p>I'm doing cool research on Online Contention Resolution Schemes under Professor Beyhaghi of the UMass Theory Group, in the Early Researchers Scholars Program.
+        Check back later for how this turns out!
+      </p>
+    </section>
+
+    
+    
   </main>
 
+<footer class="site-footer">
+  <p class="footer-text">Check out my LinkedIn and other socials below.</p>
 
-
-</body>
-
-
-<footer>
-  <p>Check out my Linkedin and other socials below.</p>
-  <div>
-
-
-    <a href="https://www.linkedin.com/in/austin-lio" target="_blank"><img src="linkedinlogo.png" height="75"></a>
-
-
-    <a href="https://github.com/austin100" target="_blank"><img src="GitHub_Invertocat_Black.png" height="75"></a>
-
+  <div class="footer-socials">
+    <a href="https://www.linkedin.com/in/austin-lio" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <img src="linkedinlogo.png" alt="LinkedIn">
+    </a>
+    <a href="https://github.com/austinlio" target="_blank" rel="noopener" aria-label="GitHub">
+      <img src="GitHub_Invertocat_Black.png" alt="GitHub">
+    </a>
   </div>
 
-  <p>&copy; 2026 Austin Lio. All rights reserved.</p>
-
-  <p> Last modified December 30, 2026 </p>
-
+  <p class="footer-legal">&copy; 2026 Austin Lio. All rights reserved.</p>
+  <p>Updated as of December 31, 2026</p>
 </footer>
-
+</body>
 
 </html>
